@@ -5,7 +5,7 @@
 
 [![Website](https://img.shields.io/badge/Website-jefftarimo.co.ke-0d9488?style=for-the-badge&logo=google-chrome&logoColor=white)](https://jefftarimo.co.ke)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jeff_Tarimo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jeff-tarimo-043515151)
-[![Email](https://img.shields.io/badge/Email-tarimojeff%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarimojeff@gmail.com)
+[![Email](https://img.shields.io/badge/Email-tarimojeff%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:business@jefftarimo.co.ke)
 [![Location](https://img.shields.io/badge/Location-Nairobi%2C%20Kenya-1e293b?style=for-the-badge&logo=google-maps&logoColor=white)](https://maps.google.com/?q=Nairobi,Kenya)
 
 <br />
